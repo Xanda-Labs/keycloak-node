@@ -2,7 +2,7 @@
   "name": "@deron/keycloak-node",
   "version": "1.0.0",
   "description": "Move a Node.js (Express) app's logins to Keycloak SSO: routes, user linking, logout, bearer tokens for mobile APIs and user/password import.",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "type": "module",
   "exports": {
     ".": "./src/index.js"
@@ -10,7 +10,10 @@
   "bin": {
     "keycloak-import-users": "./bin/keycloak-import-users.js"
   },
-  "files": ["src", "bin"],
+  "files": [
+    "src",
+    "bin"
+  ],
   "engines": {
     "node": ">=20"
   },
